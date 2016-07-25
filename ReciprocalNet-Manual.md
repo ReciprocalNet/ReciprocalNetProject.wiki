@@ -1,4 +1,4 @@
-**## Reciprocal Net – Setup Main and Partner Sites**
+## Reciprocal Net – Setup Main and Partner Sites
 
 ***
 
@@ -65,7 +65,7 @@ Step 5: Execute the next script for partner site – partner2.sh
 
 ***
 
-**## Reciprocal Net – Server Migration**
+## Reciprocal Net – Server Migration
 
 The steps followed for migration are:
 Step 1: We need to backup Reciprocal Net data on the old server to be migrated.
