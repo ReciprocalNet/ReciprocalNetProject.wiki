@@ -6,10 +6,10 @@ Main Site:
 
 Step 1: Enable SE Linux
 
-*sudo vi /etc/sysconfig/selinux 
-        +change SELinux=enforcing and save and close the file
-*sudo touch ./autorelabel 
-*sudo reboot 
+*    sudo vi /etc/sysconfig/selinux 
+        +    change SELinux=enforcing and save and close the file
+*    sudo touch ./autorelabel 
+*    sudo reboot 
 
 Step 2: Import code from GitHub
 
