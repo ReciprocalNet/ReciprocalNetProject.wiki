@@ -68,6 +68,7 @@ into /etc/recipnet/ of partner server.
 ## Reciprocal Net – Server Migration
 
 The steps followed for migration are:
+
 **Step 1: We need to backup Reciprocal Net data on the old server to be migrated.**
 
 sudo systemctl stop mariadb
