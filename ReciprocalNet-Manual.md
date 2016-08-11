@@ -105,7 +105,7 @@ sudo cp -fR var/recipnet/ /var
 
 **Step 6: Copy the sitegrant file from backup etc/recipnet folder to /etc/recipnet of new server manually.**
 
-sudo cp etc/recipnet /recipnt.sitegrant /etc/recipnet
+sudo cp etc/recipnet/recipnet.sitegrant /etc/recipnet
 
 **Step 7: Database import using mysqldump**
 
