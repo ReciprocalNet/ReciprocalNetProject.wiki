@@ -7,7 +7,7 @@ Main Site:
 Step 1: Enable SE Linux
 
 *    sudo vi /etc/sysconfig/selinux 
-        *    change SELinux=enforcing and save and close the file
+* * change SELinux=enforcing and save and close the file
 *    sudo touch ./autorelabel 
 *    sudo reboot 
 
