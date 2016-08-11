@@ -4,31 +4,31 @@
 
 Main Site:
 
-Step 1: Enable SE Linux
+**Step 1: Enable SE Linux**
 
 *    sudo vi /etc/sysconfig/selinux 
      * change SELinux=enforcing and save and close the file
 *    sudo touch ./autorelabel 
 *    sudo reboot 
 
-Step 2: Import code from GitHub
+**Step 2: Import code from GitHub**
 
 git clone  https://github.com/ReciprocalNet/ReciprocalNetProject.git
 
 The entire source code folder is copied to our system. We now need to create a .tgz source file from the downloaded git source code for rpm build.
 
-Step 3: Execute the first script – script.sh
+**Step 3: Execute the first script – script.sh**
 
 for maria db do: remove anonymous users: y and rest n
 
-Step 4: Make changes in the below file for creating site grant
+**Step 4: Make changes in the below file for creating site grant**
 
 Modify javasrc/org/recipnet/coordinator/CreateSiteGrant.java with SiteId and Lab information; (server name, URL, Lab name, etc.)
 
 cd ReciprocalNetProject/BUILD/RecipNet-SourceCode/javasrc/org/recipnet/coordinator/ 
 sudo vi CreateSiteGrant.java
 
-Step 5: Execute the next script – script2.sh
+**Step 5: Execute the next script – script2.sh**
 
 
 ***
